@@ -46,7 +46,10 @@ Após manuseá-lo criei uma nova tabela.
 3. Modelagem
 
 Nesta fase, os dados já se encontravam configurados de forma satisfatória e por isso não vi necessidade de nova alteração.
-PRINT6
+
+
+<img width="1785" alt="Print6" src="https://github.com/sandro003/Sprint-Engenharia-de-Dados/assets/45487327/67d516de-f59e-44b7-b815-5dcd3c7d8011">
+
 
 Lembrando que os dados haviam sido baixados localmente do site "Kaggle (https://www.kaggle.com/datasets/shreyanshverma27/online-sales-dataset-popular-marketplace-data)" e disponibilizados no Databrics de forma manual.
 
