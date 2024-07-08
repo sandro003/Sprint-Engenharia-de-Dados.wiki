@@ -62,11 +62,6 @@ Nesta fase, conforme print abaixo procurei descrever o processo através de imag
 
 
 
-Transient
-
-<img width="797" alt="PrintTransient" src="https://github.com/sandro003/Sprint-Engenharia-de-Dados/assets/45487327/d0c33cc1-102d-439e-88d9-855f332fbdd3">
-
-
 
 BRONE / SILVER / GOLD
 
@@ -76,14 +71,6 @@ BRONE / SILVER / GOLD
 
 <img width="1283" alt="PrintGold" src="https://github.com/sandro003/Sprint-Engenharia-de-Dados/assets/45487327/b2316efb-7e18-4b93-8aac-739483f43cb1">
 
-
-Transient - usei minha pasta local Download como "Parquet"
-
-Bronze - após subir o "csv" para cluster fiz um ajuste inicial criei e exibi a tabela
-
-Silver - preciso fazer um drop na tabela e tirar algumas colunas .... tirar prints de antes de depois do processo
-
-Gold - onde comecei a responder os questionamentos feitos no início do projeto
 
 
 <img width="1788" alt="Print3" src="https://github.com/sandro003/Sprint-Engenharia-de-Dados/assets/45487327/49f3396e-a114-49f8-9cc2-89feac280232">
