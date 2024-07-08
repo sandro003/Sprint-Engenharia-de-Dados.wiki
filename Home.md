@@ -1,6 +1,6 @@
 Sprint: Engenharia de Dados
 
-INTRDUCAO COMPLETA DO MVP
+INTRDUÇÃO COMPLETA DO MVP
 
 Com base no objetivo real deste MVP procurei explorar as transações de vendas online em diferentes categorias de produtos na Ásia. Procurando testar a minha hipótese com qualidade e estando no caminho certo de torná-la o produto final entendi que que o MVP deveria gerar valor para o negócio desde seu início. Com isso procurei criar uma hipótese boa o bastante para que as pessoas, que correspondem ao meu público alvo, pudessem fazer a melhor validação possível e pagar por ela.
 
@@ -13,6 +13,8 @@ Base de Dados: Kaggle (https://www.kaggle.com/datasets/shreyanshverma27/online-s
 
 
 <img width="1782" alt="Print1" src="https://github.com/sandro003/Sprint-Engenharia-de-Dados/assets/45487327/b36db3c8-706b-4584-929b-7c2549575225">
+
+
 2. Coleta de Dados
 
 Nesta fase, com o dado definido procurei coletá-lo e armazená-lo na cloud (Databrickd).
@@ -34,7 +36,7 @@ Nesta fase, com o dado definido procurei coletá-lo e armazená-lo na cloud (Dat
 
 
 
-Após manusiá-lo criei uma nova tabela.
+Após manuseá-lo criei uma nova tabela.
 
 <img width="1786" alt="Print5" src="https://github.com/sandro003/Sprint-Engenharia-de-Dados/assets/45487327/167545c1-32d3-43c1-b9fe-4b0c64f348b4">
 
@@ -43,10 +45,10 @@ Após manusiá-lo criei uma nova tabela.
 
 3. Modelagem
 
-Nesta fase, os dadoas já se encontravam configurados de forma satisfatória e por isso não vi necessidade de nova alteração.
+Nesta fase, os dados já se encontravam configurados de forma satisfatória e por isso não vi necessidade de nova alteração.
 PRINT6
 
-Lembrando que os dados haviam sido baixados localmente do site "Kaggle (https://www.kaggle.com/datasets/shreyanshverma27/online-sales-dataset-popular-marketplace-data)" e ingestados no Databrics de forma manual.
+Lembrando que os dados haviam sido baixados localmente do site "Kaggle (https://www.kaggle.com/datasets/shreyanshverma27/online-sales-dataset-popular-marketplace-data)" e disponibilizados no Databrics de forma manual.
 
 
 4. Carga
@@ -73,7 +75,7 @@ BRONE / SILVER / GOLD
 
 
 Transient - usei minha pasta local Download como "Parquet"
-Bronze - após subir o csv para cluster fiz um ajuste inicial criei e exibi a tabela
+Bronze - após subir o "csv" para cluster fiz um ajuste inicial criei e exibi a tabela
 Silver - preciso fazer um drop na tabela e tirar algumas colunas .... tirar prints de antes de depois do processo
 Gold - onde comecei a responder os questionamentos feitos no início do projeto
 
@@ -118,9 +120,9 @@ Neste MVP deparei com algumas situações que até então nem se quer imaginava 
 
 2- Uma vez com algumas perguntas elencadas fui buscar uma base de dados confiável e segura e optei por seguir a indicação do curso.
 
-3- Baixei o arquivo csv localmente e depois fiz a ingestão dos dados no Databrics de forma manual.
+3- Baixei o arquivo csv localmente e depois fiz a ingestão dos dados no Databricks de forma manual.
 
 4- Uma vez na cloud criei uma tabela usando o modelo de dados em Esquema Estrela para manuseio e, lá na frente, percebi que havia cometido um erro ao não corrigir alguns campos na tabela que vieram como "string" e só fui perceber quando deu erro "null" ao fazer a consulta no banco.
 
-5- Em relação ao Databricks percebi que o mesmo matava meu cluster toda vez que ele ficava inativo por muito tempo e como paliativo tive que cloná-lo e refazer todo o processo de subida dos arquivos sempre que conectava na plataforma.
+5- Em relação ao Databricks percebi que o mesmo matava meu cluster toda vez que ele ficava inativo por muito tempo e como paliativo tive que clonar o cluster e refazer todo o processo de subida dos arquivos sempre que conectava na plataforma.
 
