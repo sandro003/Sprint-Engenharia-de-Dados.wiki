@@ -78,9 +78,13 @@ BRONE / SILVER / GOLD
 
 
 Transient - usei minha pasta local Download como "Parquet"
+
 Bronze - após subir o "csv" para cluster fiz um ajuste inicial criei e exibi a tabela
+
 Silver - preciso fazer um drop na tabela e tirar algumas colunas .... tirar prints de antes de depois do processo
+
 Gold - onde comecei a responder os questionamentos feitos no início do projeto
+
 
 <img width="1788" alt="Print3" src="https://github.com/sandro003/Sprint-Engenharia-de-Dados/assets/45487327/49f3396e-a114-49f8-9cc2-89feac280232">
 
