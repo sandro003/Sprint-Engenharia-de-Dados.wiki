@@ -100,7 +100,7 @@ BRONE / SILVER / GOLD
 
 
  - Em que o método de pagamento na Asia poderia impactar no volume de vendas?
- A ideia é saber qual meio de pagamento estaria precisando de mais atenção e com isso realizar novas campanhas para estimular seu uso. Neste caso foi analisado qie o meio de pagamento PayPal precisava de uma atenção muito maior na Ásia, já que não houve venda com esse método.
+ A ideia é saber qual meio de pagamento estaria precisando de mais atenção e com isso realizar novas campanhas para estimular seu uso. Neste caso foi analisado que o meio de pagamento PayPal precisava de uma atenção muito maior na Ásia, já que não houve venda com esse método.
 
 
 <img width="1264" alt="Asiacredito" src="https://github.com/sandro003/Sprint-Engenharia-de-Dados/assets/45487327/dad4a5d3-c58d-4e4f-a989-581869a2e0a9">
