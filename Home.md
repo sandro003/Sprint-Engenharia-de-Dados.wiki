@@ -92,7 +92,7 @@ BRONE / SILVER / GOLD
 <img width="1281" alt="PrintPergunta1" src="https://github.com/sandro003/Sprint-Engenharia-de-Dados/assets/45487327/de0d1f62-00c3-4d11-a9fc-70422e920e0a">
 
 
- - Quais quais os produtos mais populares das regiões?
+ - Quais são os produtos mais populares das regiões?
  A ideia é identificar os produtos com mais aceitação de definir novas políticas de recomendação para os mesmos.
 
 <img width="894" alt="Captura de Tela 2024-07-08 às 15 24 28" src="https://github.com/sandro003/Sprint-Engenharia-de-Dados/assets/45487327/7b2835c5-2299-498a-9936-9ddeace33975">
@@ -100,7 +100,7 @@ BRONE / SILVER / GOLD
 
 
  - Em que o método de pagamento na Asia poderia impactar no volume de vendas?
- A ideia é saber qual meio de pagamento estaria precisando de mais atenção e com isso realizar novas campanhas para estimular seu uso. Neste caso foi analisado qie o meio de pagamento PayPal precisa de uma atenção muito maior na Ásia.
+ A ideia é saber qual meio de pagamento estaria precisando de mais atenção e com isso realizar novas campanhas para estimular seu uso. Neste caso foi analisado qie o meio de pagamento PayPal precisava de uma atenção muito maior na Ásia, já que não houve venda com esse método.
 
 
 <img width="1264" alt="Asiacredito" src="https://github.com/sandro003/Sprint-Engenharia-de-Dados/assets/45487327/dad4a5d3-c58d-4e4f-a989-581869a2e0a9">
