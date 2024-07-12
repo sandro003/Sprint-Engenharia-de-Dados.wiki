@@ -130,3 +130,19 @@ Neste MVP deparei com algumas situações que até então nem se quer imaginava 
 
 5- Em relação ao Databricks percebi que o mesmo matava meu cluster toda vez que ele ficava inativo por muito tempo e como paliativo tive que clonar o cluster e refazer todo o processo de subida dos arquivos sempre que conectava na plataforma.
 
+
+
+BIBLIOGRAFIA:
+
+Arquitetura medallion. Databricks, 2024. Disponível em: https://www.databricks.com/br/glossary/medallion-architecture. Acesso em: 08/07/2024.
+
+Evolution to the Data Lakehouse. Databricks, 2024. Disponível em: https://www.databricks.com/blog/2021/05/19/evolution-to-the-data-lakehouse.html. Acesso em: 08/07/2024.
+
+Medallion architecture: best practices for managing Bronze, Silver and Gold. Piethein Medium, 2023. Disponível em: https://piethein.medium.com/medallion-architecture-best-practices-for-managing-bronze-silver-and-gold-486de7c90055. Acesso em: 08/07/2024.
+
+Online Sales Dataset - Popular Marketplace Data. Kaggle, 2021. Disponível em: https://www.kaggle.com/datasets/shreyanshverma27/online-sales-dataset-popular-marketplace-data. Acesso em: 01/07/2024.
+
+Conectando o Power BI ao Databricks (Serverless). Youtube, 2023. Disponível em: https://www.youtube.com/watch?v=Bf4eYxhOpJU. Acesso em: 20/06/2024
+
+Databricks: o que é e para que serve?. Alura, 2023. Disponível em: https://www.alura.com.br/artigos/databricks-o-que-e-para-que-serve. Acesso em: 11/06/2024.
+
