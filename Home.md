@@ -126,7 +126,7 @@ Neste MVP deparei com algumas situações que até então nem se quer imaginava 
 
 3- Baixei o arquivo csv localmente e depois fiz a ingestão dos dados no Databricks de forma manual.
 
-4- Uma vez na cloud criei uma tabela usando o modelo de dados em Esquema Estrela para manuseio e, lá na frente, percebi que havia cometido um erro ao não corrigir alguns campos na tabela que vieram como "string" e só fui perceber quando deu erro "null" ao fazer a consulta no banco. O problema foi corrigido.
+4- Uma vez na cloud criei uma tabela para manuseio e, lá na frente, percebi que havia cometido um erro ao não corrigir alguns campos na tabela que vieram como "string" e só fui perceber quando deu erro "null" ao fazer a consulta no banco. O problema foi corrigido.
 
 5- Em relação ao Databricks percebi que o mesmo matava meu cluster toda vez que ele ficava inativo por muito tempo e como paliativo tive que clonar o cluster e refazer todo o processo de subida dos arquivos sempre que conectava na plataforma.
 
