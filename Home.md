@@ -1,6 +1,6 @@
 Sprint: Engenharia de Dados
 
-INTRDUÇÃO DO MVP
+INTRDUÇÃO
 
 Com base no objetivo real deste MVP procurei explorar as transações de vendas online em diferentes categorias de produtos na Ásia. Procurando testar a minha hipótese com qualidade e estando no caminho certo de torná-la o produto final entendi que que o MVP deveria gerar valor para o negócio desde seu início. Com isso procurei criar uma hipótese boa o bastante para que as pessoas, que correspondem ao meu público alvo, pudessem fazer a melhor validação possível e pagar por ela.
 
