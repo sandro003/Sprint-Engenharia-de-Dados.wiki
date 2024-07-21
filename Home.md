@@ -63,7 +63,7 @@ Nesta fase, conforme print abaixo procurei descrever o processo através de imag
 
 
 
-BRONE / SILVER / GOLD
+BROZE / SILVER / GOLD
 
 
 <img width="1321" alt="PrintBronze" src="https://github.com/sandro003/Sprint-Engenharia-de-Dados/assets/45487327/94b1e75e-ee9b-4258-879c-42c12bf39037">
